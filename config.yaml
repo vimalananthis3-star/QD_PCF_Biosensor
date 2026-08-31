@@ -1,0 +1,57 @@
+project:
+  name: "QD-PCF dual-channel multi-biomarker biosensor"
+  version: "0.1.0-reconstruction"
+  random_seed: 20260831
+
+geometry:
+  pitch_um: 2.2
+  air_hole_diameter_um: 1.8
+  core_diameter_um: 4.5
+  sensing_channel_diameter_um: 3.0
+  lattice_rings: 3
+  gold_thickness_nm: 40.0
+  silver_thickness_nm: 25.0
+  qd_thickness_nm: 10.0
+  qd_diameter_nm: 6.0
+  pml_thickness_um: 1.0
+  fiber_length_mm: 10.0
+
+simulation:
+  backend: "portable_reconstruction"
+  wavelength_min_nm: 500.0
+  wavelength_max_nm: 1500.0
+  wavelength_step_nm: 0.25
+  analyte_ri_min: 1.330
+  analyte_ri_max: 1.420
+  analyte_ri_step: 0.010
+  target_mesh_elements: 120000
+  resonance_convergence_percent: 0.05
+  spectrometer_resolution_nm: 0.10
+  nominal_fwhm_nm: 28.0
+  reference_ri: 1.330
+  reference_resonance_nm: 875.0
+  nominal_sensitivity_nm_per_riu: 11575.0
+  nonlinear_sensitivity_term_nm_per_riu2: 1200.0
+
+materials:
+  silica_thermo_optic_per_c: 1.1e-5
+  reference_temperature_c: 25.0
+  gold_model: "rakic_drude_lorentz_simplified"
+  silver_model: "rakic_drude_lorentz_simplified"
+  qd_core: "CdSe"
+  qd_shell: "ZnS"
+
+temperature:
+  min_c: 25.0
+  max_c: 45.0
+  step_c: 5.0
+
+crosstalk:
+  perturbation_ri: 0.010
+  coupling_fraction: 0.012
+  acceptance_threshold_percent: 2.0
+
+validation:
+  sensitivity_relative_tolerance_percent: 2.0
+  fom_relative_tolerance_percent: 1.0
+  wavelength_range_tolerance_nm: 0.0

@@ -1,0 +1,6 @@
+biomarker,reported_channel1_sensitivity_nm_per_riu,reported_channel2_sensitivity_nm_per_riu,reported_fwhm_nm,reported_high_concentration_shift_nm,reported_resolution_riu,reported_accuracy_percent,status
+COVID-19 Spike Protein,12300,11850,28,82,7.8e-6,98.2,manuscript_reported_requires_revalidation
+Interleukin-6,11600,12050,30,79,8.1e-6,97.9,manuscript_reported_requires_revalidation
+C-Reactive Protein (CRP),12150,11900,27,81,7.6e-6,98.4,manuscript_reported_requires_revalidation
+Cardiac Troponin,11750,11500,31,76,8.3e-6,97.5,manuscript_reported_requires_revalidation
+D-Dimer,12400,12100,26,85,7.5e-6,98.7,manuscript_reported_requires_revalidation
